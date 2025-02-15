@@ -22,5 +22,5 @@ Erstellt werden soll ein Spiel, in dem man die Aufgabe hat, im Stile eines Cooki
   * schnellere Bewegung
   * mehrere Reinigungsgeräte
   * Bots, die reinigen und auch upgegradet werden können u.a. auch die KI.
-  sein.
+* Außerdem kann man den Bürokomplex weitere Räume ergänzen.
 
