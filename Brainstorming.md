@@ -24,3 +24,7 @@ Erstellt werden soll ein Spiel, in dem man die Aufgabe hat, im Stile eines Cooki
   * Bots, die reinigen und auch upgegradet werden können u.a. auch die KI.
 * Außerdem kann man den Bürokomplex weitere Räume ergänzen.
 
+## Mockup
+
+<img width="810" alt="Bildschirmfoto 2025-02-15 um 09 58 05" src="https://github.com/user-attachments/assets/8fbe433b-1d3c-439d-9219-1368317b5b3f" />
+
